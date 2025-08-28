@@ -2,7 +2,7 @@ import random
 name = "Kxrbz"
 question = "Should we order pizza tonight?"
 answer = ""
-random_number = random.randint(1,9)
+random_number = random.randint(1,10)
 # print(random_number)
 
 if random_number == 1:
@@ -23,6 +23,9 @@ elif random_number == 8:
   answer = "Outlook not so good"
 elif random_number == 9:
   answer = "Very doubtful"
+elif random_number == 10:
+  answer = "Never in a million years"
+
 
 print(name + " asks: " + question)
 print("Magic 8-Ball's answers: " + answer)
